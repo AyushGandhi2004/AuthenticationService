@@ -16,11 +16,23 @@ pnpm-debug.log*
 
 # Environment files
 .env
-.env.*
+.env.local
+.env.development
+.env.development.local
+.env.production
+.env.production.local
 backend/.env
-backend/.env.*
+backend/.env.local
+backend/.env.development
+backend/.env.development.local
+backend/.env.production
+backend/.env.production.local
 frontend/.env
-frontend/.env.*
+frontend/.env.local
+frontend/.env.development
+frontend/.env.development.local
+frontend/.env.production
+frontend/.env.production.local
 
 # OS and editor files
 .DS_Store
